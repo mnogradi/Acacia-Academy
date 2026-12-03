@@ -12,11 +12,12 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="mobile-menu-content">
                 <div class="mobile-menu-close">✕</div>
                 <div class="mobile-menu-links">
-                    <a href="index.html" class="mobile-nav-link">Home</a>
-                    <a href="about.html" class="mobile-nav-link">About</a>
-                    <a href="lessons.html" class="mobile-nav-link">Lessons</a>
-                    <a href="resources.html" class="mobile-nav-link">Resources</a>
-                    <a href="index.html#contact" class="mobile-nav-link">Inquire</a>
+                    <a href="/" class="mobile-nav-link">Home</a>
+                    <a href="/about" class="mobile-nav-link">About</a>
+                    <a href="/lessons" class="mobile-nav-link">Lessons</a>
+                    <a href="/preschool" class="mobile-nav-link">Preschool</a>
+                    <a href="/resources" class="mobile-nav-link">Resources</a>
+                    <a href="/#contact" class="mobile-nav-link">Inquire</a>
                 </div>
             </div>
         `;

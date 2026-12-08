@@ -181,9 +181,9 @@ nav .container {
 }
 
 .hero-title {
-    font-size: 5rem;
-    line-height: 1.1;
-    margin-bottom: 2rem;
+    font-size: clamp(2.35rem, 4.5vw, 3.5rem);
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
 }
 
 .hero-title .italic {

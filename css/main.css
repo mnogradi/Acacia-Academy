@@ -1103,3 +1103,68 @@ footer {
         padding: 0.8rem 0.85rem;
     }
 }
+
+
+/* Mobile reflow: one full-width field per row, with no narrow grid tracks. */
+@media (max-width: 768px) {
+    .contact-form {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 1.35rem 1rem;
+    }
+
+    .contact-form .form-row {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        min-width: 0;
+        gap: 0;
+    }
+
+    .contact-form .form-row > .form-group,
+    .contact-form > .form-group {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-form .form-group label,
+    .contact-form .form-group input,
+    .contact-form .form-group select,
+    .contact-form .form-group textarea {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .contact-form input:not([type="checkbox"]):not([type="hidden"]),
+    .contact-form select,
+    .contact-form textarea {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        min-height: 3.25rem;
+        font-size: 16px;
+    }
+
+    .contact-form textarea {
+        min-height: 8rem;
+    }
+
+    .contact-form .btn-submit {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: normal;
+    }
+}

@@ -29,7 +29,7 @@
     <link rel="apple-touch-icon" href="assets/images/favicon.png">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/main.css?v=3">
+    <link rel="stylesheet" href="css/main.css?v=5">
 </head>
 
 <body>
@@ -75,8 +75,7 @@
                 <p style="color: var(--slate); font-size: 1.1rem; line-height: 1.8; max-width: 750px; margin: 0 auto 2rem;">
                     A fun, play-based 45-minute group music class right here in Rogersville, thoughtfully designed for ages 3–5 with zero homework—no piano at home required. Whether your child goes on to study piano or another instrument, this class builds a joyful foundation in pitch, rhythm, and coordination.
                 </p>
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKayano3xJLcQSYX_OpNpdEG8y0PwFec_ysWkdWlLNMM2ZAA/viewform"
-                    target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+                <a href="#interest" class="btn btn-primary"
                     style="display: inline-block; padding: 1rem 2rem;">Join the Interest List</a>
             </div>
 
@@ -119,19 +118,11 @@
                 <h2 class="serif italic" style="font-size: 2.25rem; margin-bottom: 1rem; color: var(--midnight);">
                     Planned Times &amp; Pricing</h2>
                 <p style="color: var(--slate); font-size: 1rem; line-height: 1.75; max-width: 680px; margin: 0 auto;">
-                    Final pricing and class times will be confirmed once classes are set based on family interest.
+                    Final pricing and class times will be confirmed once classes are set based on family interest. A minimum of three students is needed to run a class.
                 </p>
             </div>
 
-            <!-- <div class="expect-grid" style="text-align: left;">
-                <div style="background: white; border: 1px solid var(--border-color); padding: 2.5rem;">
-                    <span class="detail-label" style="display: block; margin-bottom: 0.75rem;">Flexible Scheduling</span>
-                    <h3 class="serif italic" style="font-size: 1.45rem; margin-bottom: 1rem; color: var(--midnight);">Class Times</h3>
-                    <p style="color: var(--slate); font-size: 0.98rem; line-height: 1.75; margin: 0;">
-                        Class days and times will be scheduled around family availability and nap schedules. Let us know what works best for your family on the interest form!
-                    </p>
-                </div> -->
-
+            <div style="max-width: 440px; margin: 0 auto;">
                 <div style="background: white; border: 1px solid var(--border-color); padding: 2.5rem;">
                     <span class="detail-label" style="display: block; margin-bottom: 0.75rem;">4-Week Block Tuition</span>
                     <h3 class="serif italic" style="font-size: 1.45rem; margin-bottom: 0.75rem; color: var(--midnight);">Planned Pricing</h3>
@@ -149,7 +140,7 @@
     </section>
 
     <!-- Interest List CTA -->
-    <section class="section-padding" style="background: white;">
+    <section id="interest" class="section-padding" style="background: white; scroll-margin-top: 4rem;">
         <div class="container" style="max-width: 760px; text-align: center;">
             <div class="reveal">
                 <span class="section-tag">No Commitment</span>
@@ -158,11 +149,51 @@
                 <p style="color: var(--slate); font-size: 1.08rem; line-height: 1.8; margin-bottom: 2rem;">
                     Join the interest list (with no commitment) for early access before spots open to the public, and let us know which days and times work best for your family.
                 </p>
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdKayano3xJLcQSYX_OpNpdEG8y0PwFec_ysWkdWlLNMM2ZAA/viewform"
-                    target="_blank" rel="noopener noreferrer" class="btn btn-primary"
-                    style="display: inline-block; padding: 1.1rem 2.25rem;">
-                    Preschool Music Classes – Interest &amp; Waitlist
-                </a>
+                <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" data-web3form data-success="Thank you! You are on the interest list, and you will hear from us once class days and times are set." style="text-align: left;">
+                    <input type="hidden" name="access_key" value="d8a79663-1dcd-499e-a84d-531c973c2326">
+                    <input type="hidden" name="subject" value="Preschool interest list &mdash; Acacia Academy of Music">
+                    <input type="hidden" name="from_name" value="Acacia Academy Website">
+                    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="detail-label" for="pre-name">Parent / Guardian Name</label>
+                            <input type="text" id="pre-name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="detail-label" for="pre-email">Email</label>
+                            <input type="email" id="pre-email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="detail-label" for="pre-phone">Phone (optional)</label>
+                            <input type="tel" id="pre-phone" name="phone" autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label class="detail-label" for="pre-child">Child Name(s) &amp; Age(s)</label>
+                            <input type="text" id="pre-child" name="child" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                            <label class="detail-label" for="pre-start">Preferred Start</label>
+                            <select id="pre-start" name="preferred_start">
+                                <option value="Either Spring or Fall">Either Spring or Fall</option>
+                                <option value="Spring">Spring</option>
+                                <option value="Fall">Fall</option>
+                            </select>
+                        </div>
+
+                    <div class="form-group">
+                            <label class="detail-label" for="pre-times">Days &amp; Times That Work Best (specific times help us choose one that suits the group)</label>
+                            <textarea id="pre-times" name="days_and_times" rows="3"></textarea>
+                        </div>
+
+                    <button type="submit" class="btn btn-submit">Join the Interest List</button>
+                    <div class="form-status" role="status" aria-live="polite"></div>
+                </form>
             </div>
         </div>
     </section>
@@ -172,7 +203,7 @@
         <div class="container">
             <div class="footer-bottom">
                 <div style="display: flex; align-items: center; gap: 0.75rem;">
-                    <span>© 2026 Acacia Academy of Music</span>
+                    <span>© <span class="copyright-year">2026</span> Acacia Academy of Music</span>
                     <a href="https://www.facebook.com/people/Acacia-Academy-of-Music/61594611394447/" target="_blank" rel="noopener" aria-label="Acacia Academy of Music on Facebook" style="display: inline-flex; color: #ffffff; line-height: 0;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.23 10.44 22v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.91h-2.34V22C18.34 21.23 22 17.08 22 12.06Z"/>
@@ -200,6 +231,43 @@
 
     <!-- Scripts -->
     <script src="js/main.js"></script>
+    <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
+    <script>
+        (function () {
+            document.querySelectorAll('form[data-web3form]').forEach(function (form) {
+                var status = form.querySelector('.form-status');
+                var btn = form.querySelector('button[type="submit"]');
+                var label = btn.textContent;
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    btn.disabled = true;
+                    btn.textContent = 'Sending\u2026';
+                    status.className = 'form-status';
+                    status.textContent = '';
+                    fetch(form.action, {
+                        method: 'POST',
+                        headers: { 'Accept': 'application/json' },
+                        body: new FormData(form)
+                    })
+                        .then(function (r) { return r.json().then(function (d) { return r.ok && d.success; }); })
+                        .then(function (ok) {
+                            if (!ok) throw new Error('send failed');
+                            form.reset();
+                            status.className = 'form-status success';
+                            status.textContent = form.getAttribute('data-success');
+                        })
+                        .catch(function () {
+                            status.className = 'form-status error';
+                            status.innerHTML = 'Sorry, something went wrong. Please email <a href="mailto:info@acacia-academy.com">info@acacia-academy.com</a> or call/text (256) 607-3190.';
+                        })
+                        .then(function () {
+                            btn.disabled = false;
+                            btn.textContent = label;
+                        });
+                });
+            });
+        })();
+    </script>
 </body>
 
 </html>

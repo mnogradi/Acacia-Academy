@@ -29,7 +29,7 @@
     <link rel="apple-touch-icon" href="assets/images/favicon.png">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="css/main.css?v=3">
+    <link rel="stylesheet" href="css/main.css?v=5">
 </head>
 
 <body>
@@ -69,7 +69,7 @@
     <section class="section-padding" style="padding-top: 6rem;">
         <div class="container" style="max-width: 900px;">
             <div class="reveal">
-                <img src="assets/images/picture.png?v=1" alt="Acacia Academy of Music" class="profile-img">
+                <img src="assets/images/picture.png?v=1" alt="Morgan Nogradi, founder and piano teacher at Acacia Academy of Music" class="profile-img">
 
                 <p style="color: var(--slate); font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
                     Acacia Academy of Music was founded by <strong>Morgan Nogradi</strong> to provide a clear, structured, and enjoyable approach to piano study. The academy combines the richness of the European classical tradition with a strong emphasis on healthy, sustainable playing.
@@ -88,7 +88,7 @@
                 </p>
 
                 <p style="color: var(--slate); font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem;">
-                    Morgan is currently continuing her studies toward the <strong>ARSM Performance Diploma</strong> and <strong>Grade 8 Music Theory</strong>, reflecting a lifelong commitment to musical pedagogy and classical education. When she is not on the piano bench, she serves as the founder and typesetter behind <a href="https://northpass.press" style="color: var(--dawn-gold); font-weight: bold;">North Pass Press</a>, an independent publishing imprint dedicated to restoring historical literature and educational works—an interest that directly inspires Acacia's interdisciplinary studies such as <em>Music in History</em> and <em>Poetry & Lyrics</em>.
+                    Morgan is currently continuing her studies toward the <strong>ARSM Performance Diploma</strong>, the <strong>ARSM Teaching Diploma</strong>, and <strong>Grade 8 Music Theory</strong>, reflecting a lifelong commitment to musical pedagogy and classical education. When she is not on the piano bench, she serves as the founder and typesetter behind <a href="https://northpass.press" style="color: var(--dawn-gold); font-weight: bold;">North Pass Press</a>, an independent publishing imprint dedicated to restoring historical literature and educational works—an interest that directly inspires Acacia's interdisciplinary approach to <em>Music History</em>.
                 </p>
 
                 <div class="qualifications-horizontal">
@@ -109,6 +109,10 @@
                             <strong>ARSM Teaching Diploma</strong>
                         </div>
                 </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="/#contact" class="btn btn-primary" style="display: inline-block; padding: 1rem 2.25rem;">Request a Free Intro Lesson</a>
+                </div>
             </div>
         </div>
     </section>
@@ -120,7 +124,7 @@
         <div class="container">
             <div class="footer-bottom">
                 <div style="display: flex; align-items: center; gap: 0.75rem;">
-                    <span>© 2026 Acacia Academy of Music</span>
+                    <span>© <span class="copyright-year">2026</span> Acacia Academy of Music</span>
                     <a href="https://www.facebook.com/people/Acacia-Academy-of-Music/61594611394447/" target="_blank" rel="noopener" aria-label="Acacia Academy of Music on Facebook" style="display: inline-flex; color: #ffffff; line-height: 0;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.23 10.44 22v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.91h-2.34V22C18.34 21.23 22 17.08 22 12.06Z"/>
@@ -148,6 +152,7 @@
 
     <!-- Scripts -->
     <script src="js/main.js"></script>
+    <script>document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </body>
 
 </html>

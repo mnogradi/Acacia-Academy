@@ -398,8 +398,8 @@ nav .container {
 
 .detail-label {
     display: block;
-    font-size: 0.6rem;
-    letter-spacing: 0.3em;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--dawn-gold);
     margin-bottom: 0.5rem;
@@ -452,14 +452,14 @@ nav .container {
 
 input, select, textarea {
     width: 100%;
-    padding: 1.25rem;
+    padding: 1rem;
     background: var(--ivory);
     border: 1px solid var(--border-color);
     color: var(--midnight);
     font-family: inherit;
-    font-size: 0.75rem;
+    font-size: 0.8rem;
     letter-spacing: 0.1em;
-    text-transform: uppercase;
+    text-transform: none;
 }
 
 input:focus, select:focus, textarea:focus {

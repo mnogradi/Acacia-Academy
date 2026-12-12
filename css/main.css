@@ -944,227 +944,44 @@ footer {
     }
 }
 
-
-
-
-/* =========================================
-   Contact forms: refined desktop + mobile
-   ========================================= */
-.contact-form {
-    width: 100%;
-    max-width: 100%;
-    padding: clamp(1.25rem, 4vw, 3rem);
-    border-radius: 2px;
-    box-shadow: 0 12px 34px rgba(15, 17, 19, 0.045);
-}
-
-.contact-form .form-row {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
-    margin-bottom: 0;
-}
-
-.contact-form .form-group {
-    min-width: 0;
-    margin-bottom: 1.35rem;
-}
-
-.contact-form .detail-label {
-    margin-bottom: 0.55rem;
-    line-height: 1.45;
-    letter-spacing: 0.12em;
-}
-
-.contact-form input:not([type="checkbox"]):not([type="hidden"]),
-.contact-form select,
-.contact-form textarea {
-    display: block;
-    min-width: 0;
-    min-height: 3.25rem;
-    padding: 0.85rem 1rem;
-    border: 1px solid rgba(30, 41, 59, 0.18);
-    border-radius: 2px;
-    background: #fbfaf7;
-    color: var(--midnight);
-    font: inherit;
-    font-size: 1rem;
-    line-height: 1.45;
-    letter-spacing: normal;
-    text-transform: none;
-    box-shadow: none;
-    transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
-}
-
-.contact-form select {
-    cursor: pointer;
-}
-
-.contact-form textarea {
-    min-height: 7.5rem;
-    resize: vertical;
-}
-
-.contact-form input::placeholder,
-.contact-form textarea::placeholder {
-    color: #747b82;
-    opacity: 1;
-}
-
-.contact-form input:focus,
-.contact-form select:focus,
-.contact-form textarea:focus {
-    outline: none;
-    border-color: var(--dawn-gold);
-    background: #fff;
-    box-shadow: 0 0 0 3px rgba(197, 163, 93, 0.15);
-}
-
-.contact-form input:focus-visible,
-.contact-form select:focus-visible,
-.contact-form textarea:focus-visible,
-.contact-form .btn-submit:focus-visible {
-    outline: 2px solid var(--dawn-gold);
-    outline-offset: 2px;
-}
-
-.contact-form .btn-submit {
-    min-height: 3.5rem;
-    padding: 1rem 1.5rem;
-    margin-top: 0.25rem;
-    border-radius: 2px;
-    font: inherit;
-    font-size: 0.78rem;
-    letter-spacing: 0.14em;
+/* Enrollment Announcement Banner */
+.announcement-bar {
+    min-height: 38px;
+    padding: 0.55rem 1rem;
+    background: var(--ivory);
+    color: var(--slate);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    border-bottom: 1px solid rgba(197, 163, 93, 0.3);
+    font-size: 0.68rem;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
+    position: relative;
+    z-index: 1001;
 }
-
-.contact-form .btn-submit:disabled {
-    cursor: wait;
-    opacity: 0.7;
+.announcement-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--dawn-gold); flex-shrink: 0;
 }
-
-.contact-form .form-status {
-    margin-top: 1rem;
-    font-size: 0.9rem;
-    line-height: 1.6;
+.announcement-title { font-weight: 700; color: var(--midnight); }
+.announcement-divider { color: var(--dawn-gold); }
+.announcement-detail {
+    font-weight: 400; letter-spacing: 0.04em; text-transform: none;
 }
-
-.contact-form .form-status.success,
-.contact-form .form-status.error {
-    padding: 0.85rem 1rem;
-    border-left: 3px solid var(--dawn-gold);
-    background: #f8f6f0;
+.announcement-link {
+    color: var(--midnight); font-weight: 700;
+    border-bottom: 1px solid var(--dawn-gold);
+    padding-bottom: 1px; margin-left: 0.3rem;
 }
-
-.contact-form .form-status.error {
-    border-left-color: #9b3d35;
-}
-
-.contact-form .form-status a {
-    text-decoration: underline;
-    text-underline-offset: 2px;
-}
-
-@media (max-width: 768px) {
-    .contact-form {
-        padding: 1.5rem 1.15rem;
+.announcement-link:hover { color: #8a6a23; }
+@media (max-width: 600px) {
+    .announcement-bar {
+        gap: 0.45rem 0.6rem; padding: 0.65rem 0.75rem;
+        font-size: 0.62rem; text-align: center;
     }
-
-    .contact-form .form-row {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 0;
-    }
-
-    .contact-form .form-group {
-        margin-bottom: 1.15rem;
-    }
-
-    .contact-form .detail-label {
-        font-size: 0.68rem;
-    }
-
-    .contact-form .btn-submit {
-        min-height: 3.35rem;
-        padding: 0.95rem 1rem;
-        font-size: 0.72rem;
-        letter-spacing: 0.1em;
-    }
-}
-
-@media (max-width: 380px) {
-    .contact-form {
-        padding: 1.2rem 0.9rem;
-    }
-
-    .contact-form input:not([type="checkbox"]):not([type="hidden"]),
-    .contact-form select,
-    .contact-form textarea {
-        padding: 0.8rem 0.85rem;
-    }
-}
-
-
-/* Mobile reflow: one full-width field per row, with no narrow grid tracks. */
-@media (max-width: 768px) {
-    .contact-form {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-        box-sizing: border-box;
-        padding: 1.35rem 1rem;
-    }
-
-    .contact-form .form-row {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        width: 100%;
-        min-width: 0;
-        gap: 0;
-    }
-
-    .contact-form .form-row > .form-group,
-    .contact-form > .form-group {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-        box-sizing: border-box;
-    }
-
-    .contact-form .form-group label,
-    .contact-form .form-group input,
-    .contact-form .form-group select,
-    .contact-form .form-group textarea {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-        box-sizing: border-box;
-    }
-
-    .contact-form input:not([type="checkbox"]):not([type="hidden"]),
-    .contact-form select,
-    .contact-form textarea {
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-        box-sizing: border-box;
-        min-height: 3.25rem;
-        font-size: 16px;
-    }
-
-    .contact-form textarea {
-        min-height: 8rem;
-    }
-
-    .contact-form .btn-submit {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        box-sizing: border-box;
-        white-space: normal;
-    }
+    .announcement-detail { flex-basis: 100%; }
+    .announcement-link { margin-left: 0.15rem; }
 }
